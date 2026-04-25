@@ -1,0 +1,50 @@
+# ----------------------------
+# Database (local only)
+# ----------------------------
+database/
+*.db
+
+# ----------------------------
+# Generated data (pipeline output)
+# ----------------------------
+data/raw/*.csv
+data/processed/*.csv
+data/processed/kpis/*.csv
+
+# Allow optional small sample data (if you add later)
+!data/sample/
+
+# ----------------------------
+# Python cache
+# ----------------------------
+__pycache__/
+*.py[cod]
+
+# ----------------------------
+# Virtual environments
+# ----------------------------
+venv/
+.env
+.env.*
+
+# ----------------------------
+# IDE / Editor
+# ----------------------------
+.vscode/
+.idea/
+
+# ----------------------------
+# OS files
+# ----------------------------
+.DS_Store
+Thumbs.db
+
+# ----------------------------
+# Streamlit cache
+# ----------------------------
+.streamlit/
+
+# ----------------------------
+# Logs
+# ----------------------------
+*.log
